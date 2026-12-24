@@ -2,9 +2,6 @@
 
 ## I'm a Developer!
 
-- 🔭 I'm currently working on building a [deployment system](https://ctrlplane.dev).
-- ⚡ I've created and contributed to many open-source projects.
-
 ### Connect with me
 
 [<img align="left" alt="jsbroks | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
